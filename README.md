@@ -1,2 +1,0 @@
-# TEJ
-Test repository
